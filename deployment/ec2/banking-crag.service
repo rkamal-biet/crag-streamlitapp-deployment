@@ -1,0 +1,24 @@
+# systemd unit for the Banking CRAG Streamlit app.
+# setup_server.sh fills in the __PLACEHOLDERS__ and installs it as /etc/systemd/system/banking-crag.service
+#   status:  sudo systemctl status banking-crag
+#   logs:    sudo journalctl -u banking-crag -f
+[Unit]
+Description=Banking CRAG Streamlit app
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=__APP_USER__
+WorkingDirectory=__REPO_DIR__/app
+Environment=PYTHONUNBUFFERED=1
+ExecStart=__REPO_DIR__/.venv/bin/streamlit run streamlit_app.py --server.port __PORT__ --server.address 0.0.0.0 --server.headless true --browser.gatherUsageStats false
+Restart=always
+RestartSec=5
+# Lets this non-root service listen on port 80 (no web server or root needed).
+AmbientCapabilities=CAP_NET_BIND_SERVICE
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

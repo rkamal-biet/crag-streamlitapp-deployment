@@ -1,0 +1,3 @@
+# Local development / CI: app dependencies + test runner.
+-r requirements.txt
+pytest==8.4.2

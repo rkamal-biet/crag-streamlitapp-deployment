@@ -1,0 +1,18 @@
+# secrets
+.env
+*.pem
+*.ppk
+deployment/option1-automated/config.psd1
+deployment/option1-automated/.state/
+
+# python / jupyter
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# files the notebook's section 19 writes next to itself (the maintained copies live in app/)
+notebook/crag_pipeline.py
+notebook/streamlit_app.py
