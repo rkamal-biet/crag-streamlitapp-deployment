@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1130" viewBox="0 0 1800 1130" font-family="Noto Sans, Noto Sans CJK SC, DejaVu Sans, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<defs>
+<marker id="e-2563EB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker>
+<marker id="s-2563EB" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#2563EB"/></marker>
+<marker id="e-16A34A" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#16A34A"/></marker>
+<marker id="s-16A34A" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#16A34A"/></marker>
+<marker id="e-EA580C" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker>
+<marker id="s-EA580C" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#EA580C"/></marker>
+<marker id="e-6B7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6B7280"/></marker>
+<marker id="s-6B7280" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#6B7280"/></marker>
+</defs>
+<rect width="1800" height="1130" fill="#FFFFFF"/>
+<text x="30" y="48" font-size="30" font-weight="bold" fill="#111827" text-anchor="start">How a browser request reaches the Banking CRAG app on AWS (free tier)</text>
+<text x="30" y="80" font-size="17" font-weight="normal" fill="#4B5563" text-anchor="start">Bare minimum: 1 EC2 instance + 1 security group + 1 key pair, inside the account's default VPC (its Internet Gateway gives the instance a public IP).</text>
+<rect x="30" y="270" width="250" height="140" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+<text x="155" y="302" font-size="20" font-weight="bold" fill="#111827" text-anchor="middle">End user</text>
+<text x="155" y="328" font-size="15" font-weight="normal" fill="#4B5563" text-anchor="middle">Web browser</text>
+<rect x="48" y="342" width="214" height="34" rx="6" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.5"/>
+<text x="155" y="365" font-size="16" font-weight="bold" fill="#2563EB" text-anchor="middle">http://13.233.10.20</text>
+<text x="155" y="396" font-size="13" font-weight="normal" fill="#4B5563" text-anchor="middle">(public IPv4 of the instance)</text>
+<rect x="30" y="560" width="250" height="110" rx="10" fill="#F3F4F6" stroke="#6B7280" stroke-width="2"/>
+<text x="155" y="592" font-size="20" font-weight="bold" fill="#111827" text-anchor="middle">You (admin)</text>
+<text x="155" y="618" font-size="15" font-weight="normal" fill="#4B5563" text-anchor="middle">PuTTY  ·  SSH port 22</text>
+<text x="155" y="642" font-size="15" font-weight="normal" fill="#4B5563" text-anchor="middle">user: ubuntu</text>
+<rect x="30" y="690" width="250" height="90" rx="10" fill="#FFFFFF" stroke="#6B7280" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="155" y="716" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">Key pair: banking-crag-key</text>
+<text x="155" y="740" font-size="13" font-weight="normal" fill="#4B5563" text-anchor="middle">private key (.ppk) on your PC</text>
+<text x="155" y="762" font-size="13" font-weight="normal" fill="#4B5563" text-anchor="middle">public key put on the instance</text>
+<path d="M330,395 C300,395 296,352 328,346 C326,318 366,304 384,326 C396,300 446,304 446,336 C474,336 478,392 448,395 Z" fill="#F9FAFB" stroke="#9CA3AF" stroke-width="2"/>
+<text x="388" y="374" font-size="17" font-weight="bold" fill="#4B5563" text-anchor="middle">Internet</text>
+<rect x="470" y="115" width="990" height="660" rx="14" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2.5"/>
+<text x="490" y="145" font-size="18" font-weight="bold" fill="#B45309" text-anchor="start">AWS Cloud  ·  Region ap-south-1 (Mumbai)</text>
+<rect x="565" y="165" width="875" height="590" rx="12" fill="#FAF5FF" stroke="#7C3AED" stroke-width="2"/>
+<text x="585" y="193" font-size="16" font-weight="bold" fill="#6D28D9" text-anchor="start">Default VPC  172.31.0.0/16  (exists in every account)</text>
+<rect x="690" y="210" width="735" height="530" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="708" y="236" font-size="15" font-weight="bold" fill="#15803D" text-anchor="start">Default public subnet</text>
+<rect x="715" y="250" width="690" height="475" rx="10" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.5" stroke-dasharray="9 5"/>
+<text x="733" y="276" font-size="15" font-weight="bold" fill="#DC2626" text-anchor="start">Security group: banking-crag-sg</text>
+<rect x="490" y="292" width="150" height="150" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+<text x="565" y="318" font-size="16" font-weight="bold" fill="#5B21B6" text-anchor="middle">Internet</text>
+<text x="565" y="338" font-size="16" font-weight="bold" fill="#5B21B6" text-anchor="middle">Gateway</text>
+<text x="565" y="364" font-size="13" font-weight="normal" fill="#4B5563" text-anchor="middle">public IP</text>
+<text x="565" y="382" font-size="13" font-weight="bold" fill="#111827" text-anchor="middle">13.233.10.20</text>
+<text x="565" y="399" font-size="13" font-weight="normal" fill="#4B5563" text-anchor="middle">↑↓  1:1 translation</text>
+<text x="565" y="416" font-size="13" font-weight="normal" fill="#4B5563" text-anchor="middle">private IP</text>
+<text x="565" y="434" font-size="13" font-weight="bold" fill="#111827" text-anchor="middle">172.31.5.10</text>
+<rect x="735" y="455" width="255" height="250" rx="8" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.5"/>
+<text x="750" y="480" font-size="16" font-weight="bold" fill="#DC2626" text-anchor="start">Inbound rules (the firewall)</text>
+<text x="750" y="508" font-size="14" font-weight="bold" fill="#16A34A" text-anchor="start">✓  TCP 80   from 0.0.0.0/0</text>
+<text x="776" y="526" font-size="13" font-weight="normal" fill="#4B5563" text-anchor="start">everyone: the web app</text>
+<text x="750" y="554" font-size="14" font-weight="bold" fill="#16A34A" text-anchor="start">✓  TCP 22   from My IP</text>
+<text x="776" y="572" font-size="13" font-weight="normal" fill="#4B5563" text-anchor="start">only you: PuTTY / SSH</text>
+<text x="750" y="600" font-size="14" font-weight="bold" fill="#DC2626" text-anchor="start">✗  any other port</text>
+<text x="776" y="618" font-size="13" font-weight="normal" fill="#4B5563" text-anchor="start">dropped (e.g. 8501, 5432)</text>
+<line x1="750" y1="634" x2="975" y2="634" stroke="#FCA5A5" stroke-width="1.5"/>
+<text x="750" y="658" font-size="14" font-weight="bold" fill="#111827" text-anchor="start">Outbound: all allowed</text>
+<text x="750" y="678" font-size="13" font-weight="normal" fill="#4B5563" text-anchor="start">Stateful: replies to allowed</text>
+<text x="750" y="695" font-size="13" font-weight="normal" fill="#4B5563" text-anchor="start">requests always go back out</text>
+<rect x="1010" y="262" width="375" height="440" rx="10" fill="#FFF7ED" stroke="#EA580C" stroke-width="2.5"/>
+<text x="1028" y="288" font-size="16" font-weight="bold" fill="#C2410C" text-anchor="start">EC2 instance  ·  t3.micro (free tier)</text>
+<text x="1028" y="308" font-size="13" font-weight="normal" fill="#4B5563" text-anchor="start">Ubuntu 24.04  ·  16 GB gp3  ·  172.31.5.10</text>
+<rect x="1030" y="322" width="335" height="70" rx="8" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
+<text x="1047" y="346" font-size="15" font-weight="bold" fill="#2563EB" text-anchor="start">Port 80  ·  listening on 0.0.0.0</text>
+<text x="1047" y="368" font-size="13" font-weight="normal" fill="#4B5563" text-anchor="start">(all interfaces, so outside traffic</text>
+<text x="1047" y="384" font-size="13" font-weight="normal" fill="#4B5563" text-anchor="start"> can reach it; not just 127.0.0.1)</text>
+<rect x="1030" y="405" width="215" height="40" rx="8" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.5"/>
+<text x="1045" y="431" font-size="14" font-weight="bold" fill="#6B7280" text-anchor="start">sshd · port 22 (PuTTY)</text>
+<rect x="1030" y="470" width="335" height="66" rx="8" fill="#FFFFFF" stroke="#EA580C" stroke-width="1.5"/>
+<text x="1047" y="494" font-size="15" font-weight="bold" fill="#111827" text-anchor="start">systemd service: banking-crag</text>
+<text x="1047" y="513" font-size="12" font-weight="normal" fill="#4B5563" text-anchor="start">streamlit run streamlit_app.py --server.port 80</text>
+<text x="1047" y="529" font-size="12" font-weight="normal" fill="#4B5563" text-anchor="start">user ubuntu · auto-restart · starts at boot</text>
+<rect x="1030" y="550" width="335" height="82" rx="8" fill="#FFFFFF" stroke="#EA580C" stroke-width="1.5"/>
+<text x="1047" y="574" font-size="15" font-weight="bold" fill="#111827" text-anchor="start">streamlit_app.py  →  crag_pipeline.py</text>
+<text x="1047" y="594" font-size="13" font-weight="normal" fill="#4B5563" text-anchor="start">LangGraph CRAG: retrieve → grade →</text>
+<text x="1047" y="611" font-size="13" font-weight="normal" fill="#4B5563" text-anchor="start">rewrite (if needed) → generate → validate</text>
+<text x="1047" y="627" font-size="13" font-weight="normal" fill="#111827" text-anchor="start"></text>
+<rect x="1030" y="646" width="335" height="40" rx="8" fill="#FFFFFF" stroke="#6B7280" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="1047" y="672" font-size="14" font-weight="bold" fill="#6B7280" text-anchor="start">app/.env  ·  API keys  ·  chmod 600</text>
+<polyline points="1305,392 1305,468" fill="none" stroke="#2563EB" stroke-width="2.5" marker-end="url(#e-2563EB)" stroke-linejoin="round"/>
+<polyline points="1305,536 1305,548" fill="none" stroke="#2563EB" stroke-width="2.5" marker-end="url(#e-2563EB)" stroke-linejoin="round"/>
+<text x="1615" y="150" font-size="18" font-weight="bold" fill="#111827" text-anchor="middle">External services</text>
+<text x="1615" y="172" font-size="14" font-weight="normal" fill="#4B5563" text-anchor="middle">(outbound HTTPS 443)</text>
+<rect x="1490" y="195" width="250" height="100" rx="10" fill="#FFF7ED" stroke="#EA580C" stroke-width="2"/>
+<text x="1615" y="237" font-size="19" font-weight="bold" fill="#111827" text-anchor="middle">EURI API</text>
+<text x="1615" y="263" font-size="14" font-weight="normal" fill="#4B5563" text-anchor="middle">chat model + embeddings</text>
+<polyline points="1367,575 1440,575 1440,245 1488,245" fill="none" stroke="#EA580C" stroke-width="2.5" stroke-dasharray="8 5" marker-start="url(#s-EA580C)" marker-end="url(#e-EA580C)" stroke-linejoin="round"/>
+<rect x="1490" y="345" width="250" height="100" rx="10" fill="#FFF7ED" stroke="#EA580C" stroke-width="2"/>
+<text x="1615" y="387" font-size="19" font-weight="bold" fill="#111827" text-anchor="middle">Qdrant Cloud</text>
+<text x="1615" y="413" font-size="14" font-weight="normal" fill="#4B5563" text-anchor="middle">vector database</text>
+<polyline points="1367,593 1440,593 1440,395 1488,395" fill="none" stroke="#EA580C" stroke-width="2.5" stroke-dasharray="8 5" marker-start="url(#s-EA580C)" marker-end="url(#e-EA580C)" stroke-linejoin="round"/>
+<rect x="1490" y="495" width="250" height="100" rx="10" fill="#FFF7ED" stroke="#EA580C" stroke-width="2"/>
+<text x="1615" y="537" font-size="19" font-weight="bold" fill="#111827" text-anchor="middle">LangSmith</text>
+<text x="1615" y="563" font-size="14" font-weight="normal" fill="#4B5563" text-anchor="middle">traces (agent address)</text>
+<polyline points="1367,611 1440,611 1440,545 1488,545" fill="none" stroke="#EA580C" stroke-width="2.5" stroke-dasharray="8 5" marker-start="url(#s-EA580C)" marker-end="url(#e-EA580C)" stroke-linejoin="round"/>
+<polyline points="280,335 306,335" fill="none" stroke="#2563EB" stroke-width="3.5" marker-end="url(#e-2563EB)" stroke-linejoin="round"/>
+<polyline points="452,335 488,335" fill="none" stroke="#2563EB" stroke-width="3.5" marker-end="url(#e-2563EB)" stroke-linejoin="round"/>
+<polyline points="640,335 1028,335" fill="none" stroke="#2563EB" stroke-width="3.5" marker-end="url(#e-2563EB)" stroke-linejoin="round"/>
+<polyline points="1028,372 642,372" fill="none" stroke="#16A34A" stroke-width="3.5" marker-end="url(#e-16A34A)" stroke-linejoin="round"/>
+<polyline points="488,372 454,372" fill="none" stroke="#16A34A" stroke-width="3.5" marker-end="url(#e-16A34A)" stroke-linejoin="round"/>
+<polyline points="306,384 282,384" fill="none" stroke="#16A34A" stroke-width="3.5" marker-end="url(#e-16A34A)" stroke-linejoin="round"/>
+<polyline points="280,615 565,615 565,444" fill="none" stroke="#6B7280" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#e-6B7280)" stroke-linejoin="round"/>
+<polyline points="640,425 1028,425" fill="none" stroke="#6B7280" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#e-6B7280)" stroke-linejoin="round"/>
+<rect x="630.5" y="321" width="169" height="26" rx="13" fill="#FFFFFF" stroke="#16A34A" stroke-width="2"/>
+<text x="715" y="340" font-size="13" font-weight="bold" fill="#16A34A" text-anchor="middle">✓ port 80 allowed</text>
+<rect x="617.0" y="411" width="196" height="26" rx="13" fill="#FFFFFF" stroke="#16A34A" stroke-width="2"/>
+<text x="715" y="430" font-size="13" font-weight="bold" fill="#16A34A" text-anchor="middle">✓ port 22 from my IP</text>
+<circle cx="293" cy="310" r="15" fill="#2563EB" stroke="#FFFFFF" stroke-width="2.5"/>
+<text x="293" y="316" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1</text>
+<circle cx="565" cy="270" r="15" fill="#2563EB" stroke="#FFFFFF" stroke-width="2.5"/>
+<text x="565" y="276" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2</text>
+<circle cx="840" cy="310" r="15" fill="#2563EB" stroke="#FFFFFF" stroke-width="2.5"/>
+<text x="840" y="316" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3</text>
+<circle cx="1010" cy="335" r="15" fill="#2563EB" stroke="#FFFFFF" stroke-width="2.5"/>
+<text x="1010" y="341" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">4</text>
+<circle cx="1440" cy="520" r="15" fill="#EA580C" stroke="#FFFFFF" stroke-width="2.5"/>
+<text x="1440" y="526" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">5</text>
+<circle cx="840" cy="397" r="15" fill="#16A34A" stroke="#FFFFFF" stroke-width="2.5"/>
+<text x="840" y="403" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">6</text>
+<line x1="30" y1="805" x2="1770" y2="805" stroke="#E5E7EB" stroke-width="2"/>
+<polyline points="30,838 85,838" fill="none" stroke="#2563EB" stroke-width="3" marker-end="url(#e-2563EB)" stroke-linejoin="round"/>
+<text x="98" y="844" font-size="15" font-weight="bold" fill="#2563EB" text-anchor="start">Request</text>
+<polyline points="203,838 258,838" fill="none" stroke="#16A34A" stroke-width="3" marker-end="url(#e-16A34A)" stroke-linejoin="round"/>
+<text x="271" y="844" font-size="15" font-weight="bold" fill="#16A34A" text-anchor="start">Response</text>
+<polyline points="385,838 440,838" fill="none" stroke="#EA580C" stroke-width="3" stroke-dasharray="8 5" marker-end="url(#e-EA580C)" stroke-linejoin="round"/>
+<text x="453" y="844" font-size="15" font-weight="bold" fill="#EA580C" text-anchor="start">App calls to external services</text>
+<polyline points="765,838 820,838" fill="none" stroke="#6B7280" stroke-width="3" stroke-dasharray="7 5" marker-end="url(#e-6B7280)" stroke-linejoin="round"/>
+<text x="833" y="844" font-size="15" font-weight="bold" fill="#6B7280" text-anchor="start">Admin SSH (PuTTY)</text>
+<text x="1770" y="844" font-size="14" font-weight="normal" fill="#4B5563" text-anchor="end" font-style="italic">IPs are examples: use your instance's Public IPv4 address.</text>
+<circle cx="45" cy="880" r="15" fill="#2563EB" stroke="#FFFFFF" stroke-width="2.5"/>
+<text x="45" y="886" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="72" y="886" font-size="16" font-weight="normal" fill="#111827" text-anchor="start">You open http://13.233.10.20. With no port in the URL, the browser sends the HTTP request to port 80; the Internet routes it to AWS.</text>
+<circle cx="45" cy="920" r="15" fill="#2563EB" stroke="#FFFFFF" stroke-width="2.5"/>
+<text x="45" y="926" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="72" y="926" font-size="16" font-weight="normal" fill="#111827" text-anchor="start">The Internet Gateway of the default VPC translates the public IP to the instance's private IP 172.31.5.10 and forwards the packet.</text>
+<circle cx="45" cy="960" r="15" fill="#2563EB" stroke="#FFFFFF" stroke-width="2.5"/>
+<text x="45" y="966" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="72" y="966" font-size="16" font-weight="normal" fill="#111827" text-anchor="start">The security group checks the destination port and the source. TCP 80 from anywhere is allowed; any port without a rule (e.g. 8501) is silently dropped.</text>
+<circle cx="45" cy="1000" r="15" fill="#2563EB" stroke="#FFFFFF" stroke-width="2.5"/>
+<text x="45" y="1006" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="72" y="1006" font-size="16" font-weight="normal" fill="#111827" text-anchor="start">Linux hands the packet to the process listening on 0.0.0.0:80: the Streamlit app, run by the systemd service banking-crag.</text>
+<circle cx="45" cy="1040" r="15" fill="#EA580C" stroke="#FFFFFF" stroke-width="2.5"/>
+<text x="45" y="1046" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">5</text>
+<text x="72" y="1046" font-size="16" font-weight="normal" fill="#111827" text-anchor="start">The app answers with CRAG: embeds the question and searches Qdrant Cloud, grades / rewrites / generates / validates with EURI, sends a trace to LangSmith.</text>
+<circle cx="45" cy="1080" r="15" fill="#16A34A" stroke="#FFFFFF" stroke-width="2.5"/>
+<text x="45" y="1086" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">6</text>
+<text x="72" y="1086" font-size="16" font-weight="normal" fill="#111827" text-anchor="start">Streamlit sends the page and the answer back over the same connection (a WebSocket). The stateful security group lets the reply out; the gateway maps it back to the public IP.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTphNjQ4Mjk2OC04MWU3LTRjOWYtOWYwMi01NDkzOTE0ZWMxYTEAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaL4q8sW+v44UalephExlBNEAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpiNmY5NWI3Ni0yMGU1LTQ1MmEtYTY3Ni0zZjQ5MDJhODg5YzhscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo9rck22ZL7W/xIQ+wXCbLiQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggKZN5wBlS2JSss7l7n4TCNdX+PZ2ume6z2nuIrP35lYGkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaE2l73x7VcTjuTJlv5ibqbcAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIGLRIFxFioiJ4mZXmwVmSpEwmhiNwypw5CmR3pUoB3LTZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GUjIZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmE2NDgyOTY4LTgxZTctNGM5Zi05ZjAyLTU0OTM5MTRlYzFhMS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmMwMzc5MzYwLWUyNmYtNDg5NS1hZjAxLTdhYjJmOWFiYTc4ZnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCApk3nAGVLYlKyzuXufhMI11f49na6Z7rPae4is/fmVgaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggOxRN1wGdORambsPh1oaGPBgBdhC4juyiHR6JCqqGzUGiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggJL6fwkbxmOE6b+VZ7tboLEUQH0drkjoZM1V/G7ZfEn50Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQKXzH6OEcSL8AjiGeY1gqqpvSjiHt0YfuNOy+WrqBXG9pQ9Twohg6/Ao2HXbC56KYmzlR2zR65u6iruOY+sQdyw=</c2pa:manifest></metadata></svg>
